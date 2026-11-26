@@ -47,10 +47,6 @@ This project demonstrates how Excel can be used to transform raw business data i
 
 The dashboard provides a consolidated view of business performance and helps identify key revenue contributors, product trends, order-status patterns and geographic performance. It also strengthened practical skills in data analysis, business reporting and communicating insights for management decision-making.
 
-## Dashboard Preview
-
-![Amazon India Dashboard](dashboard-preview.png)
-
 ## Project Details
 
 - **Domain:** Business and Sales Analytics
