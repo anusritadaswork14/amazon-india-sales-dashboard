@@ -6,7 +6,7 @@ This project focuses on analysing Amazon India's sales and business performance 
 
 The dashboard was developed to provide a clear overview of sales, profitability, product and category performance, order status, payment methods, fulfilment channels and geographic performance.
 
-The business scenario described in the project brief involves preparing a simple, easy-to-understand dashboard for a non-technical manager. The objective is to present important business information through key performance indicators (KPIs), charts and supporting analysis, enabling management to monitor performance and make informed business decisions.
+The business scenario involves preparing a simple, easy-to-understand dashboard. The objective is to present important business information through key performance indicators (KPIs), charts and supporting analysis, enabling management to monitor performance and make informed business decisions.
 
 ## 2. Project Objectives
 
