@@ -2,7 +2,7 @@
 
 **Student:** Anusrita Das  
 **Tool Used:** Microsoft Excel  
-**Internship Programme:** Sapphire IQ Data Analytics Internship  
+**Organisation:** Sapphire IQ   
 **Domain:** Business and Sales Analytics
 
 ## 1. Project Overview
