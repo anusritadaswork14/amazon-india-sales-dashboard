@@ -1,195 +1,181 @@
 # Amazon India – Business Performance Dashboard
 
+**Student:** Anusrita Das  
+**Tool Used:** Microsoft Excel  
+**Internship Programme:** Sapphire IQ Data Analytics Internship  
+**Domain:** Business and Sales Analytics
+
 ## 1. Project Overview
 
-This project focuses on analysing Amazon India's sales and business performance through an interactive Excel-based management dashboard.
+This project focuses on analysing Amazon India's business performance through an Excel-based management dashboard.
 
-The dashboard was developed to provide a clear overview of sales, profitability, product and category performance, order status, payment methods, fulfilment channels and geographic performance.
+The dashboard was designed for a non-technical management audience to provide a consolidated overview of sales, profitability, product performance, order status, payment methods, fulfilment channels and geographic performance.
 
-The business scenario involves preparing a simple, easy-to-understand dashboard. The objective is to present important business information through key performance indicators (KPIs), charts and supporting analysis, enabling management to monitor performance and make informed business decisions.
+The objective is to transform order-level sales data into meaningful business insights using key performance indicators (KPIs), charts and supporting analysis.
 
-## 2. Project Objectives
+## 2. Dataset
 
-The project addresses four major business objectives specified in the Amazon India project brief.
+**Dataset:** Amazon Sales Data India
 
-### 2.1 Overall Sales and Profit Performance
-- Analyse total sales and total profit.
-- Monitor total orders and units sold.
-- Calculate average order value (AOV).
-- Evaluate overall profit margin.
-- Examine monthly sales and profit trends.
+The supplied dataset contains:
+- **Records:** 10,000 order records
+- **Date range:** January 2024 – August 2026
+- **Geographic coverage:** Multiple Indian states
 
-### 2.2 Category and Product Performance
-- Compare sales across product categories.
-- Analyse category-wise profit and units sold.
-- Identify the top 10 products by sales.
-- Understand which categories and products contribute most to business performance.
+The dataset includes the following fields:
 
-### 2.3 Order Status and Revenue Loss
-- Analyse delivered, shipped, returned and cancelled orders.
-- Calculate return and cancellation rates.
-- Examine category-wise returns and cancellations.
-- Understand how returns and cancellations relate to sales and profitability.
-
-### 2.4 Payment, Fulfilment and Geographic Performance
-- Compare sales and profit across payment methods.
-- Evaluate sales and profit by fulfilment method.
-- Analyse state-wise sales, profit and order volume.
-- Identify important geographic markets and business channels.
-
-## 3. Dataset Description
-
-The analysis uses the supplied Amazon Sales Data India dataset.
-
-The dataset contains **10,000 order records** and includes information relating to:
-
-- Order ID and order date
-- Product category and product name
-- Quantity and unit price
-- Discount percentage
-- Total sales and profit
-- Payment method
-- Fulfilment method
-- Order status
-- Shipping city and state
-
-The dataset covers monthly records from January 2024 to August 2026.
-
-These fields were used to examine sales performance, product contributions, order outcomes, payment preferences, fulfilment channels and geographic patterns.
-
-## 4. Tools and Technologies
-
-**Microsoft Excel**
-
-- Excel Tables and data organisation
-- Pivot Tables and Pivot Charts
-- Excel formulas and calculated business metrics
-- Charts and data visualisation
-- Interactive dashboard elements and filters
-- Conditional formatting and dashboard formatting
-
-### Why Microsoft Excel?
-
-Microsoft Excel was selected because it provides accessible tools for organising transactional data, summarising business performance and presenting findings visually. Pivot Tables, formulas and charts made it possible to analyse different business dimensions and consolidate important metrics into a management dashboard.
-
-## 5. Methodology
-
-The project followed a structured data analysis workflow.
-
-1. **Data review and organisation:** Reviewed the supplied dataset and organised the order-level information for analysis.
-2. **KPI calculation:** Calculated key performance indicators, including total sales, total profit, total orders, units sold, average order value, profit margin, return rate and cancellation rate.
-3. **Sales and profitability analysis:** Summarised sales and profit across monthly periods and product categories.
-4. **Product performance analysis:** Compared product-level sales and identified the top 10 products by revenue.
-5. **Order status analysis:** Examined the distribution of delivered, shipped, returned and cancelled orders and calculated the corresponding rates.
-6. **Channel analysis:** Compared business performance across payment methods and fulfilment methods.
-7. **Geographic analysis:** Summarised sales, profit and order volume across states.
-8. **Dashboard development:** Combined the key KPIs and visualisations into an Excel dashboard designed for straightforward business interpretation.
-
-## 6. Dashboard Components
-
-The main dashboard contains seven visualisations supported by KPI cards and detailed analysis worksheets.
-
-| Dashboard visualisation | Purpose |
+| Field | Description |
 |---|---|
-| Monthly Sales & Profit | Monitors monthly sales and profit trends |
+| Order ID | Unique order identifier |
+| Order Date | Date of the order |
+| Product Category | Category of the purchased product |
+| Product Name | Name of the product |
+| Quantity | Number of units ordered |
+| Unit Price | Price per unit |
+| Discount Percentage | Discount applied |
+| Total Sales | Sales value |
+| Profit | Profit generated |
+| Payment Method | Method used for payment |
+| Fulfilment Method | Order fulfilment channel |
+| Order Status | Delivered, shipped, returned or cancelled |
+| Shipping City | Customer delivery city |
+| Shipping State | Customer delivery state |
+
+The analysis addresses four areas specified in the project brief:
+
+1. Overall sales and profit performance, including monthly trends.
+2. Category-wise and product-wise performance.
+3. Order status, returns, cancellations and associated rates.
+4. Payment methods, fulfilment channels and state-wise performance.
+
+## 3. Data Preparation
+
+The supplied sales data was organised and used as the source for the supporting analysis and dashboard.
+
+**Data checks and preparation:**
+- Reviewed the dataset structure and available fields.
+- Examined the order date and numerical fields used in the analysis.
+- Organised order-level data for sales, profit, quantity and order-status analysis.
+- Used the available product, payment, fulfilment and geographic fields to prepare supporting summaries.
+- Retained the original dataset separately from the dashboard workbook.
+
+**Derived metrics and analysis fields:**
+- Monthly sales and profit summaries were prepared for trend analysis.
+- Profit margin, average order value, return rate and cancellation rate were calculated as business performance metrics.
+- Product and category summaries were prepared using sales, profit and quantity.
+- Order-status summaries were used to examine delivered, shipped, returned and cancelled orders.
+
+**Treatment of cancelled and returned orders:**
+
+Cancelled and returned orders were included in the order-status analysis. Return rate and cancellation rate were calculated using the total number of orders as the denominator.
+
+The dashboard reports the supplied sales and profit values alongside order-status information. It does not present a separate adjusted net-sales measure after deducting returned or cancelled order revenue.
+
+## 4. KPI Definitions
+
+The dashboard includes the following key performance indicators.
+
+| KPI | Calculation |
+|---|---|
+| Total Sales | Sum of Total Sales |
+| Total Profit | Sum of Profit |
+| Total Orders | Count of unique Order IDs |
+| Total Units Sold | Sum of Quantity |
+| Average Order Value (AOV) | Total Sales ÷ Total Orders |
+| Profit Margin (%) | Total Profit ÷ Total Sales × 100 |
+| Return Rate (%) | Returned Orders ÷ Total Orders × 100 |
+| Cancellation Rate (%) | Cancelled Orders ÷ Total Orders × 100 |
+| Delivered Orders | Count of orders with Delivered status |
+| Cancelled Orders | Count of orders with Cancelled status |
+
+**Illustrative Excel formula logic:**
+
+```excel
+Total Sales = SUM(Total_Sales_Range)
+
+Total Profit = SUM(Profit_Range)
+
+Total Orders = COUNTA(Order_ID_Range)
+
+Total Units Sold = SUM(Quantity_Range)
+
+Average Order Value = Total Sales / Total Orders
+
+Profit Margin = (Total Profit / Total Sales) * 100
+
+Return Rate = (Returned Orders / Total Orders) * 100
+
+Cancellation Rate = (Cancelled Orders / Total Orders) * 100
+```
+
+These expressions explain the calculation logic behind the reported KPIs. They are not intended to represent exact cell references or to claim that every dashboard KPI card is linked to a live formula.
+
+## 5. Dashboard Preview
+
+![Amazon India Business Performance Dashboard](screenshots/Amazon%20India%20Dashboard%20Image.png)
+
+The dashboard consolidates the main business performance indicators and visualisations into one management view.
+
+**Dashboard PDF:** [View the dashboard PDF](screenshots/Amazon%20India%20Dashboard.pdf)
+
+## 6. Key Findings
+
+The completed analysis produced the following findings:
+
+1. **Overall business performance:** Total sales amounted to approximately ₹15.58 crore, while total profit was approximately ₹3.32 crore. Across 10,000 orders and 24,926 units sold, the overall profit margin was approximately 21.29%.
+
+2. **Category performance:** Electronics & Mobiles was the leading category, generating approximately ₹12.36 crore in sales and contributing around 79.3% of total sales. This indicates a substantial concentration of revenue in one category.
+
+3. **Product performance:** Laptop Backpack was the highest-selling product by revenue, generating approximately ₹2.65 crore. Power Bank 20000mAh and 5G Smartphone were the next two leading products.
+
+4. **Order outcomes:** Of the 10,000 orders, 8,147 were delivered, 868 were shipped, 485 were returned and 500 were cancelled. The return rate was 4.85%, and the cancellation rate was 5.00%.
+
+5. **Payment, fulfilment and geographic performance:** UPI generated approximately ₹7.85 crore in sales. Amazon (FBA) generated approximately ₹10.75 crore in sales and contributed the highest profit among the analysed fulfilment methods. Maharashtra led state-wise sales at approximately ₹2.96 crore.
+
+## 7. Recommendations
+
+Based on the findings, the following business actions could be considered:
+
+1. **Diversify category performance:** Electronics & Mobiles contributes approximately 79.3% of total sales. Management could explore opportunities to strengthen other categories and reduce dependence on a single category.
+
+2. **Improve order outcomes:** Returned and cancelled orders together account for 9.85% of total orders. Investigating the reasons behind these outcomes could help improve order fulfilment, product information and customer experience.
+
+3. **Optimise products, channels and markets:** Monitor inventory and demand for leading products, evaluate payment and fulfilment channel profitability, and examine opportunities for growth in high-performing markets such as Maharashtra, Karnataka and Delhi.
+
+## 8. How to Use the Dashboard
+
+The Excel workbook contains the main dashboard and supporting analysis worksheets.
+
+**Main dashboard visualisations:**
+
+| Visualisation | Purpose |
+|---|---|
+| Monthly Sales & Profit | Tracks monthly sales and profitability trends |
 | Top 10 Products by Sales | Identifies the highest-revenue products |
-| Category-wise Sales | Compares sales contributions across categories |
-| Orders by Status | Displays the distribution of order outcomes |
-| Sales by Payment Method | Compares revenue generated through payment channels |
+| Category-wise Sales | Compares sales contributions across product categories |
+| Orders by Status | Displays delivered, shipped, returned and cancelled orders |
+| Sales by Payment Method | Compares revenue across payment channels |
 | Sales by Fulfilment | Examines sales across fulfilment methods |
-| Top 10 States by Sales | Highlights the leading geographic markets |
+| Top 10 States by Sales | Highlights leading geographic markets |
 
-### Key Performance Indicators
+**KPI cards:** The dashboard presents Total Sales, Total Profit, Total Orders, Units Sold, Profit Margin, Average Order Value, Return Rate, Cancellation Rate, Delivered Orders and Cancelled Orders.
 
-The dashboard includes:
+**Supporting worksheets:** Additional worksheets provide detailed monthly, category, product, order-status, payment, fulfilment and state-wise analysis.
 
-- Total Sales
-- Total Profit
-- Total Orders
-- Units Sold
-- Profit Margin
-- Average Order Value
-- Return Rate
-- Cancellation Rate
-- Delivered Orders
-- Cancelled Orders
+The workbook also contains slicer/filter controls for interactive exploration. Users can apply the available controls to examine the corresponding dashboard data. The displayed KPI cards should be checked against the source data when filters are applied to confirm that they respond as intended.
 
-### Supporting Analysis
+## 9. Limitations
 
-Additional worksheets provide detailed breakdowns of:
+- Category-wise sales, profit and units sold are available, but a separate category-wise breakdown of returned and cancelled orders is not included in the current dashboard.
+- The dashboard does not calculate a separate adjusted net-sales figure after deducting returned and cancelled order revenue.
+- The analysis is based on the fields and records available in the supplied dataset.
+- The dashboard provides descriptive business analysis and does not establish the causes of returns, cancellations or changes in profitability.
+- Interactive filtering is limited to the slicer and filter controls included in the current workbook.
 
-- Monthly sales, profit and order volume
-- Category-wise sales, profit and units sold
-- Top 10 product performance
-- Order status and associated sales and profit
-- Payment method sales, profit and order counts
-- Fulfilment method sales, profit and order counts
-- State-wise sales, profit and order counts
+## 10. Conclusion
 
-This supporting analysis complements the main dashboard and addresses the detailed requirements of the project brief.
+The Amazon India Business Performance Dashboard demonstrates how Microsoft Excel can be used to organise transactional data, calculate business performance metrics and communicate findings through visual analysis.
 
-## 7. Key Findings
+The project highlights key revenue and profitability contributors, product performance, order outcomes, payment preferences, fulfilment performance and geographic markets.
 
-The following findings were obtained from the completed Excel analysis.
-
-### Overall Business Performance
-
-- Total sales amounted to approximately **₹15.58 crore**.
-- Total profit was approximately **₹3.32 crore**.
-- The dataset contained **10,000 orders** and **24,926 units sold**.
-- The overall profit margin was approximately **21.29%**.
-- The average order value was approximately **₹15,579**.
-
-### Category and Product Performance
-
-- Electronics & Mobiles was the leading category, generating approximately **₹12.36 crore** in sales, or 79.3% of total sales.
-- Laptop Backpack was the highest-selling product by revenue, generating approximately **₹2.65 crore**.
-- Power Bank 20000mAh and 5G Smartphone were the next two leading products by sales.
-
-### Order Status
-
-- 8,147 orders were delivered.
-- 868 orders were shipped.
-- 485 orders were returned.
-- 500 orders were cancelled.
-- The return rate was **4.85%**, while the cancellation rate was **5.00%**.
-
-### Payment and Fulfilment Performance
-
-- UPI was the leading payment method, contributing approximately **₹7.85 crore** in sales.
-- Amazon (FBA) was the largest fulfilment channel, generating approximately **₹10.75 crore** in sales.
-- Amazon (FBA) also contributed the highest profit among the analysed fulfilment methods.
-
-### Geographic Performance
-
-- Maharashtra recorded the highest state-wise sales at approximately **₹2.96 crore**.
-- Karnataka and Delhi were the next two leading states by sales.
-- These results highlight the importance of regional performance analysis in understanding business contribution.
-
-## 8. Business Recommendations
-
-Based on the observed results, the following actions could be considered:
-
-1. **Strengthen leading product categories:** Continue monitoring Electronics & Mobiles, which contributes the largest share of sales, while exploring opportunities to improve the performance of other categories.
-2. **Monitor high-performing products:** Track inventory, demand and profitability for leading products such as Laptop Backpack, Power Bank 20000mAh and 5G Smartphone.
-3. **Review returns and cancellations:** Investigate the reasons behind returned and cancelled orders to identify possible improvements in product information, order processing and customer experience.
-4. **Evaluate payment channels:** Continue monitoring UPI performance while assessing customer adoption and profitability across the other payment methods.
-5. **Review fulfilment performance:** Monitor fulfilment channels in terms of sales, profit and order volume to support operational planning.
-6. **Focus on important markets:** Examine performance in Maharashtra, Karnataka and Delhi while identifying opportunities in other states.
-
-## 9. Conclusion
-
-The Amazon India Business Performance Dashboard demonstrates how Microsoft Excel can be used to transform order-level transactional data into meaningful business insights.
-
-By combining KPI calculations, Pivot Tables, charts and supporting analysis, the project provides a consolidated view of sales, profitability, product performance, order status, payment methods, fulfilment channels and geographic contribution.
-
-The dashboard is designed to make business information easier to interpret, particularly for non-technical management users. It also demonstrates the practical application of data analysis and visualisation techniques in business performance monitoring and decision support.
-
-## 10. Project Details
-
-- **Project Title:** Amazon India – Business Performance Dashboard
-- **Domain:** Business and Sales Analytics
-- **Tool:** Microsoft Excel
-- **Internship Programme:** Sapphire IQ Data Analytics Internship
-- **Dataset:** Amazon Sales Data India
-- **Primary Deliverable:** Interactive Excel Management Dashboard with Supporting Analysis
+By presenting these insights in a consolidated and accessible format, the dashboard supports management in monitoring business performance and identifying areas for further investigation and improvement.
