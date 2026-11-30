@@ -116,8 +116,6 @@ These expressions explain the calculation logic behind the reported KPIs. They a
 
 The dashboard consolidates the main business performance indicators and visualisations into one management view.
 
-**Dashboard PDF:** [View the dashboard PDF](screenshots/Amazon%20India%20Dashboard.pdf)
-
 ## 6. Key Findings
 
 The completed analysis produced the following findings:
